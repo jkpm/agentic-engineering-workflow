@@ -1,0 +1,6 @@
+{
+  "name": "engineering-workflow",
+  "version": "0.2.0",
+  "description": "Plan, build, gate, review and accept complex software tasks, with a live pipeline pane of every agent",
+  "types": "./types/index.d.ts"
+}

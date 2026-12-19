@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.log
+
+# Local settings and state
+.claude/
+.env*
+
+# Type declarations that Claude Code generates when it loads the plugin
+.claude-plugin/types/
