@@ -157,3 +157,7 @@ claude plugin test .
 ```
 
 Running `tsc` directly reports missing modules, because the panel's types come from Claude Code and aren't included in this repository.
+
+## License
+
+[GNU General Public License v3.0](LICENSE). You can use, change and share this skill, but if you distribute it or a version based on it, you must do so under the same license and make the source available.
