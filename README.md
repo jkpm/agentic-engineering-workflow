@@ -46,13 +46,13 @@ You can also ask for "the engineering workflow" in plain language. Claude is tol
 ## How it works
 
 ```mermaid
-flowchart LR
-    Plan --> OK{You approve} --> Checks --> Build --> Gate
+flowchart TD
+    Plan["Plan, then you approve it"] --> Checks --> Build --> Gate
     Gate -->|passes| Review
     Gate -->|fails| Fix
     Review -->|problems found| Fix
-    Review -->|clear| Accept
     Fix --> Gate
+    Review -->|clear| Accept
     Gate -.->|low risk| Accept
 ```
 
